@@ -21,8 +21,7 @@ final class ConfigurationTest extends TestCase
     {
         $processor = new Processor();
 
-        $config = $processor->processConfiguration(new Configuration(), [[
-        ]]);
+        $config = $processor->processConfiguration(new Configuration(), [[]]);
 
         $expected = [
             'defaults' => [
